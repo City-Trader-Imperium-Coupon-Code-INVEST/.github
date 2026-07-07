@@ -1,4 +1,4 @@
-Looking for a smarter way to trade and save? **City Traders Imperium** is a prop trading firm offering funded trading accounts, structured evaluations, and scaling opportunities designed to help traders grow with discipline and consistency. You can now get an **exclusive 40% discount** by using the promo code: **INVEST** when you register or purchase a challenge.
+Looking for a smarter way to trade and save? **City Traders Imperium** is a prop trading firm offering funded trading accounts, structured evaluations, and scaling opportunities designed to help traders grow with discipline and consistency. You can now get an **exclusive 40% discount** by using the promo code: **INVEST** when you register or purchase a challenge!
 
 💎 **Why Choose City Traders Imperium?**
 City Traders Imperium is known for its professional trading programs, transparent rules, and strong focus on trader development and long-term performance.
